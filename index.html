@@ -222,6 +222,80 @@
     ใส่รายได้/ค่าใช้จ่ายหลายรายการ เลือกมาตรา 40(x) ระบบจะบอกว่าได้ใช้ค่าลดหย่อนพื้นฐานอะไรบ้าง และคำนวณภาษีให้ พร้อม JSON export
   </div>
 
+  <!-- DETAIL TABLE -->
+  <h2>รายละเอียดมาตรา 40 (Section 40 Details)</h2>
+  <div style="overflow-x: auto; margin-bottom: 24px;">
+    <table style="width: 100%; border-collapse: collapse;">
+      <thead>
+        <tr>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">Section40</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">IncomeTypeName</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">IncomeTypeNameTH</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">Example</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">ExpenseRate (%)</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">ExpenseMax</th>
+          <th style="background:#0f172a; padding: 8px; border: 1px solid #334155; text-align: left; font-size: 12px;">Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(1)</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Employment Income</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินเดือน ค่าจ้าง โบนัส</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินเดือน, โบนัส, ค่าล่วงเวลา</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">100,000.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินได้จากการจ้างแรงงาน</td>
+        </tr>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(2)</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Service Income</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าบริการ ค่าธรรมเนียม</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าที่ปรึกษา, ค่านายหน้า, เบี้ยประชุม</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">100,000.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินได้จากการรับทำงานให้ผู้อื่น</td>
+        </tr>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(3)</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Royalty Income</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ลิขสิทธิ์</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าลิขสิทธิ์ซอฟต์แวร์, หนัง, เพลง</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">-</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าแห่งลิขสิทธิ์</td>
+        </tr>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(1)-1</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Employment (Permanent)</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินเดือน ค่าจ้างประจำ</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินเดือน, โบนัส, ค่าจ้างรายเดือน</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">100,000.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินได้จากการจ้างแรงงานประจำ</td>
+        </tr>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(1)-2</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Temporary Employment</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าจ้างชั่วคราว / วิทยากร / เบี้ยประชุม</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าจ้างรายครั้ง, ค่าวิทยากร, เบี้ยประชุม, ค่าตอบแทนชั่วคราว</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">100,000.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินได้จากการจ้างแรงงานไม่ประจำ</td>
+        </tr>
+        <tr>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">40(1)-3</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">Daily Employment</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ค่าจ้างรายวัน / พาร์ทไทม์</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">ลูกจ้างรายวัน, พนักงาน part-time, แรงงานรับจ้างทั่วไป</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">50.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px; text-align: right;">100,000.00</td>
+          <td style="padding: 6px 8px; border: 1px solid #334155; font-size: 12px;">เงินได้จากการจ้างแรงงานรายวัน</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
   <!-- INCOME TABLE -->
   <h2>1) รายได้ (Income) – ไม่จำกัดรายการ</h2>
   <button class="btn-secondary" id="addIncomeBtn">+ เพิ่มรายได้</button>
